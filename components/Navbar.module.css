@@ -1,0 +1,122 @@
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: transparent;
+    transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+    padding: 15px 0;
+}
+
+.scrolled {
+    background-color: rgba(251, 247, 240, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: var(--shadow-sm);
+    padding: 10px 0;
+}
+
+.scrolled .logo h1 {
+    color: var(--color-primary-dark);
+}
+
+.scrolled .navLinks a {
+    color: var(--color-text);
+}
+
+.navContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo h1 {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    color: var(--color-bg);
+    letter-spacing: 2px;
+    margin-bottom: -5px;
+    transition: color 0.4s ease;
+}
+
+.logoSub {
+    font-family: var(--font-subheading);
+    font-size: 0.8rem;
+    color: var(--color-secondary);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.navLinks {
+    display: flex;
+    gap: 35px;
+    align-items: center;
+}
+
+.navLinks a {
+    font-family: var(--font-subheading);
+    font-weight: 600;
+    color: var(--color-bg);
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.navLinks a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--color-secondary);
+    transition: width 0.3s ease;
+}
+
+.navLinks a:hover::after {
+    width: 100%;
+}
+
+.navLinks a:hover {
+    color: var(--color-secondary) !important;
+}
+
+.cartBtn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cartBtn::after {
+    display: none !important;
+}
+
+.cartIcon {
+    font-size: 1.5rem;
+}
+
+.cartBadge {
+    position: absolute;
+    top: -8px;
+    right: -12px;
+    background-color: var(--color-secondary);
+    color: var(--color-primary-dark);
+    font-size: 0.75rem;
+    font-weight: 700;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}

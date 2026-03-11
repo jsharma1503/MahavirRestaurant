@@ -1,0 +1,53 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model AdminUser {
+  id       Int      @id @default(autoincrement())
+  username String   @unique
+  password String
+}
+
+model Category {
+  id    Int        @id @default(autoincrement())
+  name  String     @unique
+  items MenuItem[]
+}
+
+model MenuItem {
+  id          Int      @id @default(autoincrement())
+  name        String
+  description String
+  price       Float
+  image       String
+  categoryId  Int
+  category    Category @relation(fields: [categoryId], references: [id])
+}
+
+model Order {
+  id           Int         @id @default(autoincrement())
+  customerName String
+  phone        String
+  address      String
+  notes        String?
+  total        Float
+  status       String      @default("New") // New, Preparing, Out for delivery, Completed
+  paymentType  String      @default("Cash on delivery")
+  paymentStatus String     @default("Pending")
+  createdAt    DateTime    @default(now())
+  items        OrderItem[]
+}
+
+model OrderItem {
+  id         Int      @id @default(autoincrement())
+  orderId    Int
+  order      Order    @relation(fields: [orderId], references: [id])
+  menuItemId Int
+  quantity   Int
+  price      Float
+  name       String
+}

@@ -1,0 +1,157 @@
+.checkoutContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 140px 20px 80px;
+    min-height: 80vh;
+    justify-content: center;
+}
+
+.cartSection {
+    flex: 1.2;
+    min-width: 320px;
+}
+
+.formSection {
+    flex: 1;
+    min-width: 320px;
+    background-color: white;
+    padding: 40px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    height: fit-content;
+    border-top: 4px solid var(--color-primary);
+}
+
+.heading {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    color: var(--color-primary-dark);
+    margin-bottom: 30px;
+}
+
+.cartItems {
+    background-color: white;
+    padding: 30px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.cartItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 25px;
+    margin-bottom: 25px;
+    border-bottom: 1px dashed rgba(212, 175, 55, 0.4);
+}
+
+.itemInfo {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.cartImage {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-sm);
+}
+
+.itemInfo h4 {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    color: var(--color-primary-dark);
+}
+
+.itemInfo p {
+    color: var(--color-primary);
+    font-family: var(--font-subheading);
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.itemActions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.quantityInput {
+    width: 60px;
+    padding: 10px;
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    border-radius: var(--radius-sm);
+    background-color: var(--color-bg);
+    font-family: var(--font-body);
+    color: var(--color-text);
+    font-weight: bold;
+}
+
+.removeBtn {
+    color: #a0a0a0;
+    font-weight: 500;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.removeBtn:hover {
+    color: var(--color-primary);
+    text-decoration: underline;
+}
+
+.totalRow {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    color: var(--color-primary-dark);
+}
+
+.formRow {
+    display: flex;
+    gap: 20px;
+}
+
+.formGroup {
+    margin-bottom: 25px;
+    flex: 1;
+}
+
+.formGroup label {
+    display: block;
+    font-family: var(--font-subheading);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: var(--color-text);
+}
+
+.formGroup input,
+.formGroup textarea,
+.formGroup select {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    background-color: #fbfbfb;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus,
+.formGroup select:focus {
+    outline: none;
+    border-color: var(--color-secondary);
+    box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.1);
+    background-color: white;
+}
